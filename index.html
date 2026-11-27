@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tech7 Africa Magazine</title>
+<meta name="description" content="Tech7 Africa Magazine : startups, fintech, IA, énergies renouvelables et smart cities en Afrique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&family=Geist+Mono:wght@400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Tech7 Africa Magazine, accueil"><svg viewBox="0 0 200 200" aria-hidden="true"><polygon fill="#000" points="10,10 190,10 190,46 82,190 34,190 142,48 10,48"/></svg>Tech7 Africa Magazine</a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="rubriques.html">Rubriques</a>
+      <a href="index.html#une">À la une</a>
+      <a href="apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-pill" href="contact.html">Proposer un sujet</a>
+      <a class="btn btn-fill btn-pill" href="index.html#newsletter">S'abonner</a>
+    </div>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap" style="width:100%">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow" data-hero="fade">Magazine tech · Afrique · Depuis 2024</p>
+          <h1 class="display" aria-label="Amplifier des voix tech africaines.">
+            <span class="line"><span>Amplifier des</span></span>
+            <span class="line"><span>voix tech</span></span>
+            <span class="line"><span class="dim">africaines.</span></span>
+          </h1>
+          <p class="hero-lede" data-hero="fade">Idées, innovations et entrepreneurs qui transforment le continent. Startups, fintech, IA, énergies renouvelables et smart cities, racontés par ceux qui les construisent.</p>
+          <div class="hero-actions" data-hero="fade">
+            <a class="btn btn-fill" href="#une">Lire les derniers articles <span class="arr">→</span></a>
+            <a class="btn btn-ghost" href="#newsletter">Recevoir la newsletter</a>
+          </div>
+        </div>
+        <div class="glyph-zone" aria-hidden="true">
+          <div class="glyph-ring" data-hero="ring"></div>
+          <svg class="glyph" id="glyph" viewBox="0 0 200 200"><polygon fill="#000" points="10,10 190,10 190,46 82,190 34,190 142,48 10,48"/></svg>
+        </div>
+        <div class="stack" data-hero="fade">
+          <div><b>Fondé en</b><span>2024</span></div>
+          <div><b>Communauté LinkedIn</b><span>7 K abonnés</span></div>
+          <div><b>Couverture</b><span>Startups · Fintech · IA</span></div>
+          <div><b>Format</b><span>Actualité en ligne</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint"><i></i> Défiler</div>
+  </section>
+
+  <div class="strip" aria-label="Thématiques couvertes">
+    <div class="strip-track" id="marquee">
+      <span>Startups <em>▲</em> Fintech <em>▲</em> Intelligence artificielle <em>▲</em> Énergies renouvelables <em>▲</em> Smart cities <em>▲</em></span>
+      <span aria-hidden="true">Startups <em>▲</em> Fintech <em>▲</em> Intelligence artificielle <em>▲</em> Énergies renouvelables <em>▲</em> Smart cities <em>▲</em></span>
+    </div>
+  </div>
+
+  <section class="band" id="apropos">
+    <div class="wrap">
+      <p class="eyebrow">À propos</p>
+      <p class="manifest" id="manifest">Tech7 Africa Magazine plonge au cœur des innovations africaines. Il met en lumière les entrepreneurs, les ingénieurs et les visionnaires qui façonnent des solutions technologiques adaptées au continent et à ses défis.</p>
+    <div style="margin-top:32px"><a class="btn btn-ghost" href="apropos.html">En savoir plus <span class="arr">→</span></a></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split">
+      <div class="copy">
+        <p class="eyebrow" style="margin:0">Lecture éditoriale</p>
+        <h2 class="h2">Une rédaction qui parle le langage de ceux qui construisent.</h2>
+        <p class="body">Des reportages de terrain, des interviews de fondateurs et des analyses claires. Chaque numéro suit une idée de l'atelier jusqu'au marché, du Dakar des développeurs au Nairobi des fintechs.</p>
+        <a class="btn btn-ghost" href="rubriques.html">Explorer les rubriques <span class="arr">→</span></a>
+      </div>
+      <div class="card cli" id="cli" role="img" aria-label="Exemple de terminal Tech7 : lecture d'une rubrique et abonnement à la veille">
+        <div class="cli-bar"><i></i><i></i><i></i><span style="margin-left:8px">tech7 — terminal</span></div>
+        <pre id="cliOut"></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="rubriques">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" style="margin:0">Rubriques</p>
+        <h2 class="h2">Cinq terrains, un seul continent.</h2>
+        <p class="body">Chaque rubrique suit un secteur où l'Afrique invente ses propres réponses.</p>
+      </div>
+      <div class="grid3">
+        <article class="card wide" data-reveal>
+          <div class="tag"><span>Rubrique 01</span><b>● Actif</b></div>
+          <h3 class="h3">Startups</h3>
+          <p>Levées de fonds, fondateurs, échecs et rebonds. L'écosystème entrepreneurial vu de l'intérieur.</p>
+          <div class="foot"><a href="rubriques.html#startups">Voir la rubrique →</a></div>
+        </article>
+        <article class="card wide inv" data-reveal>
+          <div class="tag"><span>Rubrique 02</span><b>● Actif</b></div>
+          <h3 class="h3">Fintech</h3>
+          <p>Mobile money, paiements, inclusion financière. Les services qui changent la manière de payer et d'épargner.</p>
+          <div class="foot"><a href="rubriques.html#fintech">Voir la rubrique →</a></div>
+        </article>
+        <article class="card" data-reveal>
+          <div class="tag"><span>Rubrique 03</span></div>
+          <h3 class="h3">IA</h3>
+          <p>Modèles, langues locales, usages concrets pour l'agriculture, la santé et l'éducation.</p>
+          <div class="foot"><a href="rubriques.html#ia">Voir la rubrique →</a></div>
+        </article>
+        <article class="card" data-reveal>
+          <div class="tag"><span>Rubrique 04</span></div>
+          <h3 class="h3">Énergies renouvelables</h3>
+          <p>Solaire, mini-réseaux, stockage. Électrifier le continent avec des solutions adaptées.</p>
+          <div class="foot"><a href="rubriques.html#energie">Voir la rubrique →</a></div>
+        </article>
+        <article class="card" data-reveal>
+          <div class="tag"><span>Rubrique 05</span></div>
+          <h3 class="h3">Smart cities</h3>
+          <p>Mobilité, données urbaines, infrastructures. Les villes africaines se pensent en réseau.</p>
+          <div class="foot"><a href="rubriques.html#smart-cities">Voir la rubrique →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="une">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow" style="margin:0">À la une</p>
+        <h2 class="h2">Les récits du moment.</h2>
+      </div>
+      <div class="arts">
+        <article class="card art" data-reveal>
+          <div class="ph" data-parallax>Visuel à venir</div>
+          <div class="meta"><span>Fintech</span><span>·</span><span>Exemple</span></div>
+          <h3>Comment le mobile money redessine l'épargne en Afrique de l'Ouest</h3>
+          <p class="small">Titre d'exemple pour la démo. Le contenu réel sera repris depuis les publications du magazine.</p>
+        </article>
+        <article class="card art" data-reveal>
+          <div class="ph" data-parallax>Visuel à venir</div>
+          <div class="meta"><span>Énergie</span><span>·</span><span>Exemple</span></div>
+          <h3>Les mini-réseaux solaires qui alimentent les villages</h3>
+        </article>
+        <article class="card art" data-reveal>
+          <div class="ph" data-parallax>Visuel à venir</div>
+          <div class="meta"><span>IA</span><span>·</span><span>Exemple</span></div>
+          <h3>Des modèles de langue entraînés sur les langues africaines</h3>
+        </article>
+      </div>
+      <p class="note">Contenu d'exemple pour la démo de refonte</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><div class="n"><span data-count="7">7</span>K</div><div class="eyebrow" style="margin:0">Abonnés LinkedIn</div></div>
+        <div class="stat"><div class="n" data-count="2024">2024</div><div class="eyebrow" style="margin:0">Année de fondation</div></div>
+        <div class="stat"><div class="n" data-count="5">5</div><div class="eyebrow" style="margin:0">Thématiques couvertes</div></div>
+        <div class="stat"><div class="n" data-count="54">54</div><div class="eyebrow" style="margin:0">Pays à raconter</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="newsletter">
+    <div class="wrap">
+      <div class="cta" data-reveal>
+        <div>
+          <p class="eyebrow">Newsletter</p>
+          <h2 class="h2">La tech africaine, dans votre boîte mail.</h2>
+        </div>
+        <div>
+          <p>Un résumé des innovations, des fondateurs et des tendances à suivre. Sans bruit.</p>
+          <form class="form" id="nl">
+            <input id="nlEmail" type="email" placeholder="vous@exemple.com" aria-label="Adresse e-mail" required>
+            <button class="btn btn-fill" type="submit">S'abonner</button>
+          </form>
+          <div class="msg" id="nlMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="contact-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:16px"><svg viewBox="0 0 200 200" aria-hidden="true"><polygon fill="#000" points="10,10 190,10 190,46 82,190 34,190 142,48 10,48"/></svg>Tech7 Africa Magazine</a>
+        <p class="small" style="max-width:300px;margin:0">Amplifier des voix tech africaines : idées, innovations et entrepreneurs qui transforment le continent.</p>
+      </div>
+      <div><h4>Rubriques</h4><ul><li><a href="rubriques.html#startups">Startups</a></li><li><a href="rubriques.html#fintech">Fintech</a></li><li><a href="rubriques.html#ia">IA</a></li><li><a href="rubriques.html#energie">Énergies renouvelables</a></li><li><a href="rubriques.html#smart-cities">Smart cities</a></li></ul></div>
+      <div><h4>Magazine</h4><ul><li><a href="apropos.html">À propos</a></li><li><a href="index.html#une">À la une</a></li><li><a href="index.html#newsletter">Newsletter</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li class="sel">contact@exemple.com</li><li>Adresse e-mail à renseigner</li><li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="contact.html">Écrire à la rédaction</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Tech7 Africa Magazine</span><span>Maquette de démonstration</span></div>
+  </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

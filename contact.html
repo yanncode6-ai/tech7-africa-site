@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact · Tech7 Africa Magazine</title>
+<meta name="description" content="Écrire à la rédaction de Tech7 Africa Magazine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&family=Geist+Mono:wght@400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Tech7 Africa Magazine, accueil"><svg viewBox="0 0 200 200" aria-hidden="true"><polygon fill="#000" points="10,10 190,10 190,46 82,190 34,190 142,48 10,48"/></svg>Tech7 Africa Magazine</a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="rubriques.html">Rubriques</a>
+      <a href="index.html#une">À la une</a>
+      <a href="apropos.html">À propos</a>
+      <a href="contact.html" class="on" aria-current="page">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-pill" href="contact.html">Proposer un sujet</a>
+      <a class="btn btn-fill btn-pill" href="index.html#newsletter">S'abonner</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <p class="eyebrow" data-hero="fade">Contact</p>
+          <h1 class="display" aria-label="Une idée, un projet, une histoire ?">
+            <span class="line"><span>Une idée, un projet,</span></span>
+            <span class="line"><span class="dim">une histoire ?</span></span>
+          </h1>
+          <p class="lede" data-hero="fade">Écrivez à la rédaction de Tech7 Africa Magazine. Nous lisons chaque message.</p>
+        </div>
+        <div class="mark" aria-hidden="true"><svg viewBox="0 0 200 200" aria-hidden="true"><polygon fill="#000" points="10,10 190,10 190,46 82,190 34,190 142,48 10,48"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap contact-grid">
+      <div class="info" data-reveal>
+        <div><span class="eyebrow" style="margin:0;color:var(--graphite)">E-mail</span><span class="sel">contact@exemple.com</span><span class="small">Adresse à renseigner</span></div>
+        <div><span class="eyebrow" style="margin:0;color:var(--graphite)">Réseaux</span><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn · 7 K abonnés →</a></div>
+        <div><span class="eyebrow" style="margin:0;color:var(--graphite)">Téléphone</span><span>À renseigner</span></div>
+        <div><span class="eyebrow" style="margin:0;color:var(--graphite)">Adresse</span><span>À renseigner</span></div>
+      </div>
+      <form class="card fform" id="contactForm" data-reveal>
+        <div class="fgrid">
+          <div class="field"><label for="nom">Nom</label><input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required></div>
+          <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required></div>
+        </div>
+        <div class="field"><label for="sujet">Objet</label>
+          <select id="sujet" name="sujet"><option>Proposer un sujet</option><option>Partenariat éditorial</option><option>Contenu de marque</option><option>Autre demande</option></select>
+        </div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Parlez-nous de votre projet" required></textarea></div>
+        <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="btn btn-fill" type="submit">Envoyer <span class="arr">→</span></button><span class="fmsg" id="cfMsg" role="status"></span></div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer id="contact-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:16px"><svg viewBox="0 0 200 200" aria-hidden="true"><polygon fill="#000" points="10,10 190,10 190,46 82,190 34,190 142,48 10,48"/></svg>Tech7 Africa Magazine</a>
+        <p class="small" style="max-width:300px;margin:0">Amplifier des voix tech africaines : idées, innovations et entrepreneurs qui transforment le continent.</p>
+      </div>
+      <div><h4>Rubriques</h4><ul><li><a href="rubriques.html#startups">Startups</a></li><li><a href="rubriques.html#fintech">Fintech</a></li><li><a href="rubriques.html#ia">IA</a></li><li><a href="rubriques.html#energie">Énergies renouvelables</a></li><li><a href="rubriques.html#smart-cities">Smart cities</a></li></ul></div>
+      <div><h4>Magazine</h4><ul><li><a href="apropos.html">À propos</a></li><li><a href="index.html#une">À la une</a></li><li><a href="index.html#newsletter">Newsletter</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li class="sel">contact@exemple.com</li><li>Adresse e-mail à renseigner</li><li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="contact.html">Écrire à la rédaction</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Tech7 Africa Magazine</span><span>Maquette de démonstration</span></div>
+  </div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
